@@ -85,3 +85,7 @@ Os testes estatísticos não ajustam a dependência entre lutas com atletas repe
 - [Dicionário de dados](docs/DICIONARIO.md)
 - [Modelo de dados e consultas SQL](docs/MODELO_DADOS.md)
 - [Conclusão e limites](docs/CONCLUSAO.md)
+
+### Avaliação pareada e limiares
+
+Execute `python -m src.model_evaluation` para reproduzir o IC pareado, McNemar e precisão/recall por limiar, sem retreinar o modelo. Os resultados ficam em `outputs/model_comparison.json` e `outputs/alert_thresholds.csv`, e na aba Modelo preditivo do painel. O ganho está concentrado nas unânimes; nas divididas não há ganho de acurácia. A conferência externa permanece em 0/12 fichas.

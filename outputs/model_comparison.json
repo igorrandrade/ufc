@@ -1,0 +1,52 @@
+{
+  "method": "Bootstrap percentil pareado por luta: 20000 reamostragens, semente 42 reiniciada em cada grupo; McNemar exato bilateral.",
+  "scope": "Análise exploratória posterior à avaliação de 2024. Supõe independência entre lutas; atletas e eventos podem se repetir. ICs por subgrupo e testes não ajustados para multiplicidade.",
+  "alert_definition": "Classe positiva: divergência. Alerta quando 1 - P(concordância) >= limiar. Não foi escolhido limiar operacional no teste.",
+  "groups": {
+    "Todas": {
+      "n": 247,
+      "model_accuracy": 0.854251012145749,
+      "baseline_accuracy": 0.8016194331983806,
+      "model_only_correct": 25,
+      "baseline_only_correct": 12,
+      "both_correct": 186,
+      "both_wrong": 24,
+      "gain_pp": 5.263157894736842,
+      "ci95_pp": [
+        0.4048582995951417,
+        10.121457489878543
+      ],
+      "mcnemar_exact_p": 0.04703102743951604
+    },
+    "Unânime": {
+      "n": 188,
+      "model_accuracy": 0.9095744680851063,
+      "baseline_accuracy": 0.8404255319148937,
+      "model_only_correct": 18,
+      "baseline_only_correct": 5,
+      "both_correct": 153,
+      "both_wrong": 12,
+      "gain_pp": 6.914893617021277,
+      "ci95_pp": [
+        2.127659574468085,
+        11.702127659574469
+      ],
+      "mcnemar_exact_p": 0.010622024536132812
+    },
+    "Dividida": {
+      "n": 59,
+      "model_accuracy": 0.6779661016949152,
+      "baseline_accuracy": 0.6779661016949152,
+      "model_only_correct": 7,
+      "baseline_only_correct": 7,
+      "both_correct": 33,
+      "both_wrong": 12,
+      "gain_pp": 0.0,
+      "ci95_pp": [
+        -11.864406779661017,
+        11.864406779661017
+      ],
+      "mcnemar_exact_p": 1.0
+    }
+  }
+}

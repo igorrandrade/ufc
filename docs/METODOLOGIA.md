@@ -69,3 +69,16 @@ A deduplicação reduz 669 registros elegíveis de resultados a 665 lutas e 4.01
 Cada luta exige dois atletas e três rounds. Os testes verificam chaves, contagens, acertos não superiores às tentativas e integridade relacional. Os cinco empates em golpes permanecem no conjunto válido e ficam fora do denominador da concordância e do classificador.
 
 O armazenamento gera CSVs tratados e SQLite em `data/processed/`. O manifesto e o relatório de qualidade ficam em `outputs/`. O painel incorpora CSVs e JSONs no HTML, sem consultar o banco pelo navegador. A conferência externa dos campos das 12 fichas oficiais permanece pendente, conforme `outputs/source_checks.json`; hashes e testes internos não substituem essa verificação.
+
+
+## Comparação pareada e alertas
+
+`python -m src.model_evaluation` compara as mesmas 247 previsões congeladas de 2024. O ganho de acurácia recebe IC percentil de 95% por bootstrap pareado por luta (20.000 amostras; semente 42 em cada grupo). McNemar exato bilateral usa apenas os pares discordantes. São análises exploratórias, sem ajuste de multiplicidade, e pressupõem independência entre lutas; atletas e eventos se repetem.
+
+Ganho total: 5,26 p.p. (IC 0,40–10,12; p=0,0470). Unânimes: 6,91 p.p. (IC 2,13–11,70; p=0,0106). Divididas: zero (IC −11,86–11,86; p=1,0000; AUC 0,576). Os 13 acertos líquidos adicionais ocorreram nas unânimes.
+
+A classe positiva do alerta é divergência: `1 - probability >= threshold`. Precisão = TP/(TP+FP), recall = TP/(TP+FN). O arquivo `outputs/alert_thresholds.csv` inclui limiares de 0,10 a 0,90, por grupo, com contagens e denominadores. A tabela é retrospectiva: não seleciona limiar operacional no teste. A decisão de uso exige definir custos de erros/capacidade de revisão e validar em dados futuros independentes.
+
+A rotina `src.source_check` registra acesso, não confronta campos. As 12 fichas continuam sem validação externa. Um HTTP 200 ou um hash do espelho não substitui essa conferência. Para concluí-la, registrar evidência oficial e confrontar data, atletas, vencedor, método, rounds e estatísticas por atleta/round; documentar divergências e só então alterar o status.
+
+Referências técnicas: [McNemar exato](https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html); [limiares e validação](https://scikit-learn.org/stable/modules/classification_threshold.html).

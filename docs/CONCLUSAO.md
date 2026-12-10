@@ -34,7 +34,7 @@ A base relacional foi integrada; concordâncias, divergências, empates e denomi
 
 ## Papel complementar do Analytics
 
-O modelo com sete variáveis acrescenta uma análise preditiva retrospectiva. Sua melhora agregada sobre a regra de escolher o líder não mede a contribuição isolada dos golpes significativos e não é a evidência usada para responder a H1 e H2. As hipóteses são respondidas pelas contagens e proporções acima.
+O modelo com sete variáveis acrescenta uma análise preditiva retrospectiva. O ganho de 5,26 p.p. tem IC 95% pareado de 0,40 a 10,12 p.p. e McNemar exato p=0,0470, evidência exploratória limítrofe. Os 13 acertos líquidos adicionais ocorreram nas unânimes. Nas divididas, o ganho foi zero e a AUC foi 0,576. Precisão e recall por limiar são apresentados na aba do modelo; não foi escolhido limiar operacional no teste. Sua melhora agregada sobre a regra de escolher o líder não mede a contribuição isolada dos golpes significativos e não é a evidência usada para responder a H1 e H2. As hipóteses são respondidas pelas contagens e proporções acima.
 
 ## Previsão do mês seguinte
 

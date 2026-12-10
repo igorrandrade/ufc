@@ -64,6 +64,8 @@ def _dashboard(out, b, r, p, k, m, q):
                '__CHECKS__': json.dumps(checks, ensure_ascii=False)}
     page = (ROOT / 'src/dashboard_template.html').read_text(encoding='utf-8')
     page = page.replace('__FORECAST_HTML__', _forecast_html(out))
+    from .model_evaluation import html_summary
+    page = page.replace('__MODEL_EVALUATION__', html_summary())
     page = page.replace('__CONCLUSION__', build_conclusions()[1])
     for key, value in mapping.items():
         page = page.replace(key, value.replace('</', '<\\/'))  # evita fechar <script> por acidente

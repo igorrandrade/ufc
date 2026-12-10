@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 from importlib.metadata import version
 
 from .analytics import run as analytics
+from .model_evaluation import run as evaluate_model
 from .inference import run as inference
 from .forecast import run as forecast
 from .pipeline import ROOT, build
@@ -20,7 +21,7 @@ from .visuals import build as visuals
 
 
 def main():
-    stages = [('coleta e KPIs', build), ('modelo', analytics),
+    stages = [('coleta e KPIs', build), ('modelo', analytics), ('comparação pareada e limiares', evaluate_model),
               ('inferência complementar', inference), ('previsão mensal', forecast), ('visualizações e conclusão', visuals)]
     for label, action in stages:
         with contextlib.redirect_stdout(io.StringIO()):  # silencia a saída detalhada de cada etapa
