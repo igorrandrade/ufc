@@ -16,7 +16,7 @@ A associação histórica não demonstra causalidade nem erro dos juízes. O pai
 
 Abra o notebook pelo botão acima e selecione **Ambiente de execução → Executar tudo**. O notebook contém os módulos necessários, baixa três CSVs públicos do snapshot fixado e apresenta os painéis. Não requer GPU, chave de API ou montagem do Google Drive.
 
-As saídas gravadas no arquivo vêm de execução local. Ao executar, a última célula registra o ambiente utilizado e o resultado dos testes.
+Execução hospedada conferida em 10/12/2026: no Colab, as onze células de código rodaram sem erro, com os 41 testes aprovados e as 12 fichas oficiais conferidas. As saídas gravadas no arquivo vêm de uma execução local equivalente; ao executar, a célula de testes registra o ambiente utilizado e o resultado.
 
 ## Executar localmente
 
