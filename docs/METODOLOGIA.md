@@ -6,7 +6,7 @@
 2. Compreensão: eventos, resultados e estatísticas por atleta/round no espelho público.
 3. Preparação: verificar hashes, conciliar aliases por URL, padronizar textos e tipos, aplicar filtros e validar a grade completa de rounds.
 4. Modelagem: KPIs em SQLite/Python e regressão logística com sete diferenças entre líder e adversário.
-5. Avaliação: reconciliação SQL/Python, 34 testes, comparação temporal contra baseline e interpretação por tipo de decisão.
+5. Avaliação: reconciliação SQL/Python, 41 testes (incluindo a conferência das 12 fichas oficiais), comparação temporal contra baseline e interpretação por tipo de decisão.
 6. Implantação: notebook Colab e painel exportado. Código, notebook e painel disponíveis em https://github.com/igorrandrade/ufc.
 
 ## KPIs de negócio
@@ -68,7 +68,7 @@ A deduplicação reduz 669 registros elegíveis de resultados a 665 lutas e 4.01
 
 Cada luta exige dois atletas e três rounds. Os testes verificam chaves, contagens, acertos não superiores às tentativas e integridade relacional. Os cinco empates em golpes permanecem no conjunto válido e ficam fora do denominador da concordância e do classificador.
 
-O armazenamento gera CSVs tratados e SQLite em `data/processed/`. O manifesto e o relatório de qualidade ficam em `outputs/`. O painel incorpora CSVs e JSONs no HTML, sem consultar o banco pelo navegador. A conferência externa dos campos das 12 fichas oficiais permanece pendente, conforme `outputs/source_checks.json`; hashes e testes internos não substituem essa verificação.
+O armazenamento gera CSVs tratados e SQLite em `data/processed/`. O manifesto e o relatório de qualidade ficam em `outputs/`. O painel incorpora CSVs e JSONs no HTML, sem consultar o banco pelo navegador. A conferência externa das 12 fichas oficiais foi concluída em 10/12/2026, sem divergências (`outputs/source_checks.json`).
 
 
 ## Comparação pareada e alertas
@@ -79,6 +79,6 @@ Ganho total: 5,26 p.p. (IC 0,40–10,12; p=0,0470). Unânimes: 6,91 p.p. (IC 2,1
 
 A classe positiva do alerta é divergência: `1 - probability >= threshold`. Precisão = TP/(TP+FP), recall = TP/(TP+FN). O arquivo `outputs/alert_thresholds.csv` inclui limiares de 0,10 a 0,90, por grupo, com contagens e denominadores. A tabela é retrospectiva: não seleciona limiar operacional no teste. A decisão de uso exige definir custos de erros/capacidade de revisão e validar em dados futuros independentes.
 
-A rotina `src.source_check` registra acesso, não confronta campos. As 12 fichas continuam sem validação externa. Um HTTP 200 ou um hash do espelho não substitui essa conferência. Para concluí-la, registrar evidência oficial e confrontar data, atletas, vencedor, método, rounds e estatísticas por atleta/round; documentar divergências e só então alterar o status.
+A rotina `src.source_check` apenas testa o acesso automático, que o site bloqueia com verificação de navegador (25/11/2026). Por isso, em 10/12/2026 as 12 fichas foram abertas em navegador e a tabela por round de cada uma foi transcrita em `outputs/official_fichas.json`. A rotina `src.source_validation` confronta, para cada ficha, atletas, vencedor (W/L), evento, método, encerramento no R3 em 5:00, formato 3 × 5 min e, por atleta e round, golpes significativos conectados e tentados, quedas conectadas, knockdowns e tempo de controle, além dos totais e da classificação C/D/E: 39 campos por ficha, 468 no total. Resultado: 12/12 fichas validadas, 0 divergências. O teste `tests/test_source_validation.py` repete a comparação e confirma que uma alteração controlada na base é detectada. A conferência é amostral: confirma a fidelidade do espelho nas fichas sorteadas, não em todas as 665 lutas.
 
 Referências técnicas: [McNemar exato](https://www.statsmodels.org/stable/generated/statsmodels.stats.contingency_tables.mcnemar.html); [limiares e validação](https://scikit-learn.org/stable/modules/classification_threshold.html).

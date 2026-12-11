@@ -1,0 +1,469 @@
+bout_id,field,official,base,match
+0366e183296fea07,atletas,Ji Yeon Kim | Joselyne Edwards,Ji Yeon Kim | Joselyne Edwards,True
+0366e183296fea07,vencedor,Joselyne Edwards,Joselyne Edwards,True
+0366e183296fea07,evento,UFC 277: Pena vs. Nunes 2,UFC 277: Pena vs. Nunes 2,True
+0366e183296fea07,método,Dividida,Dividida,True
+0366e183296fea07,encerramento,R3 5:00,R3 5:00,True
+0366e183296fea07,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+0366e183296fea07,R1 Joselyne Edwards golpes sig. conectados,33,33,True
+0366e183296fea07,R1 Joselyne Edwards golpes sig. tentados,83,83,True
+0366e183296fea07,R1 Joselyne Edwards quedas conectadas,0,0,True
+0366e183296fea07,R1 Joselyne Edwards knockdowns,0,0,True
+0366e183296fea07,R1 Joselyne Edwards controle (s),16,16,True
+0366e183296fea07,R1 Ji Yeon Kim golpes sig. conectados,19,19,True
+0366e183296fea07,R1 Ji Yeon Kim golpes sig. tentados,53,53,True
+0366e183296fea07,R1 Ji Yeon Kim quedas conectadas,0,0,True
+0366e183296fea07,R1 Ji Yeon Kim knockdowns,0,0,True
+0366e183296fea07,R1 Ji Yeon Kim controle (s),0,0,True
+0366e183296fea07,R2 Joselyne Edwards golpes sig. conectados,34,34,True
+0366e183296fea07,R2 Joselyne Edwards golpes sig. tentados,80,80,True
+0366e183296fea07,R2 Joselyne Edwards quedas conectadas,0,0,True
+0366e183296fea07,R2 Joselyne Edwards knockdowns,0,0,True
+0366e183296fea07,R2 Joselyne Edwards controle (s),0,0,True
+0366e183296fea07,R2 Ji Yeon Kim golpes sig. conectados,32,32,True
+0366e183296fea07,R2 Ji Yeon Kim golpes sig. tentados,79,79,True
+0366e183296fea07,R2 Ji Yeon Kim quedas conectadas,0,0,True
+0366e183296fea07,R2 Ji Yeon Kim knockdowns,0,0,True
+0366e183296fea07,R2 Ji Yeon Kim controle (s),0,0,True
+0366e183296fea07,R3 Joselyne Edwards golpes sig. conectados,34,34,True
+0366e183296fea07,R3 Joselyne Edwards golpes sig. tentados,71,71,True
+0366e183296fea07,R3 Joselyne Edwards quedas conectadas,1,1,True
+0366e183296fea07,R3 Joselyne Edwards knockdowns,0,0,True
+0366e183296fea07,R3 Joselyne Edwards controle (s),105,105,True
+0366e183296fea07,R3 Ji Yeon Kim golpes sig. conectados,27,27,True
+0366e183296fea07,R3 Ji Yeon Kim golpes sig. tentados,61,61,True
+0366e183296fea07,R3 Ji Yeon Kim quedas conectadas,0,0,True
+0366e183296fea07,R3 Ji Yeon Kim knockdowns,0,0,True
+0366e183296fea07,R3 Ji Yeon Kim controle (s),19,19,True
+0366e183296fea07,total sig. atleta A,101,101,True
+0366e183296fea07,total sig. atleta B,78,78,True
+0366e183296fea07,classificação C/D/E,C,C,True
+04e2d50c24a88dbd,atletas,Abdul Razak Alhassan | Joaquin Buckley,Abdul Razak Alhassan | Joaquin Buckley,True
+04e2d50c24a88dbd,vencedor,Joaquin Buckley,Joaquin Buckley,True
+04e2d50c24a88dbd,evento,UFC Fight Night: Walker vs. Hill,UFC Fight Night: Walker vs. Hill,True
+04e2d50c24a88dbd,método,Dividida,Dividida,True
+04e2d50c24a88dbd,encerramento,R3 5:00,R3 5:00,True
+04e2d50c24a88dbd,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+04e2d50c24a88dbd,R1 Joaquin Buckley golpes sig. conectados,16,16,True
+04e2d50c24a88dbd,R1 Joaquin Buckley golpes sig. tentados,54,54,True
+04e2d50c24a88dbd,R1 Joaquin Buckley quedas conectadas,3,3,True
+04e2d50c24a88dbd,R1 Joaquin Buckley knockdowns,0,0,True
+04e2d50c24a88dbd,R1 Joaquin Buckley controle (s),48,48,True
+04e2d50c24a88dbd,R1 Abdul Razak Alhassan golpes sig. conectados,14,14,True
+04e2d50c24a88dbd,R1 Abdul Razak Alhassan golpes sig. tentados,27,27,True
+04e2d50c24a88dbd,R1 Abdul Razak Alhassan quedas conectadas,0,0,True
+04e2d50c24a88dbd,R1 Abdul Razak Alhassan knockdowns,0,0,True
+04e2d50c24a88dbd,R1 Abdul Razak Alhassan controle (s),13,13,True
+04e2d50c24a88dbd,R2 Joaquin Buckley golpes sig. conectados,26,26,True
+04e2d50c24a88dbd,R2 Joaquin Buckley golpes sig. tentados,68,68,True
+04e2d50c24a88dbd,R2 Joaquin Buckley quedas conectadas,2,2,True
+04e2d50c24a88dbd,R2 Joaquin Buckley knockdowns,0,0,True
+04e2d50c24a88dbd,R2 Joaquin Buckley controle (s),55,55,True
+04e2d50c24a88dbd,R2 Abdul Razak Alhassan golpes sig. conectados,9,9,True
+04e2d50c24a88dbd,R2 Abdul Razak Alhassan golpes sig. tentados,26,26,True
+04e2d50c24a88dbd,R2 Abdul Razak Alhassan quedas conectadas,0,0,True
+04e2d50c24a88dbd,R2 Abdul Razak Alhassan knockdowns,0,0,True
+04e2d50c24a88dbd,R2 Abdul Razak Alhassan controle (s),12,12,True
+04e2d50c24a88dbd,R3 Joaquin Buckley golpes sig. conectados,9,9,True
+04e2d50c24a88dbd,R3 Joaquin Buckley golpes sig. tentados,31,31,True
+04e2d50c24a88dbd,R3 Joaquin Buckley quedas conectadas,0,0,True
+04e2d50c24a88dbd,R3 Joaquin Buckley knockdowns,0,0,True
+04e2d50c24a88dbd,R3 Joaquin Buckley controle (s),22,22,True
+04e2d50c24a88dbd,R3 Abdul Razak Alhassan golpes sig. conectados,23,23,True
+04e2d50c24a88dbd,R3 Abdul Razak Alhassan golpes sig. tentados,41,41,True
+04e2d50c24a88dbd,R3 Abdul Razak Alhassan quedas conectadas,3,3,True
+04e2d50c24a88dbd,R3 Abdul Razak Alhassan knockdowns,0,0,True
+04e2d50c24a88dbd,R3 Abdul Razak Alhassan controle (s),189,189,True
+04e2d50c24a88dbd,total sig. atleta A,51,51,True
+04e2d50c24a88dbd,total sig. atleta B,46,46,True
+04e2d50c24a88dbd,classificação C/D/E,C,C,True
+029f5c36820fdc09,atletas,Batgerel Danaa | Kyung Ho Kang,Batgerel Danaa | Kyung Ho Kang,True
+029f5c36820fdc09,vencedor,Kyung Ho Kang,Kyung Ho Kang,True
+029f5c36820fdc09,evento,UFC 275: Teixeira vs. Prochazka,UFC 275: Teixeira vs. Prochazka,True
+029f5c36820fdc09,método,Unânime,Unânime,True
+029f5c36820fdc09,encerramento,R3 5:00,R3 5:00,True
+029f5c36820fdc09,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+029f5c36820fdc09,R1 Kyung Ho Kang golpes sig. conectados,28,28,True
+029f5c36820fdc09,R1 Kyung Ho Kang golpes sig. tentados,41,41,True
+029f5c36820fdc09,R1 Kyung Ho Kang quedas conectadas,0,0,True
+029f5c36820fdc09,R1 Kyung Ho Kang knockdowns,0,0,True
+029f5c36820fdc09,R1 Kyung Ho Kang controle (s),0,0,True
+029f5c36820fdc09,R1 Batgerel Danaa golpes sig. conectados,34,34,True
+029f5c36820fdc09,R1 Batgerel Danaa golpes sig. tentados,84,84,True
+029f5c36820fdc09,R1 Batgerel Danaa quedas conectadas,0,0,True
+029f5c36820fdc09,R1 Batgerel Danaa knockdowns,0,0,True
+029f5c36820fdc09,R1 Batgerel Danaa controle (s),1,1,True
+029f5c36820fdc09,R2 Kyung Ho Kang golpes sig. conectados,33,33,True
+029f5c36820fdc09,R2 Kyung Ho Kang golpes sig. tentados,52,52,True
+029f5c36820fdc09,R2 Kyung Ho Kang quedas conectadas,0,0,True
+029f5c36820fdc09,R2 Kyung Ho Kang knockdowns,0,0,True
+029f5c36820fdc09,R2 Kyung Ho Kang controle (s),0,0,True
+029f5c36820fdc09,R2 Batgerel Danaa golpes sig. conectados,43,43,True
+029f5c36820fdc09,R2 Batgerel Danaa golpes sig. tentados,100,100,True
+029f5c36820fdc09,R2 Batgerel Danaa quedas conectadas,0,0,True
+029f5c36820fdc09,R2 Batgerel Danaa knockdowns,0,0,True
+029f5c36820fdc09,R2 Batgerel Danaa controle (s),0,0,True
+029f5c36820fdc09,R3 Kyung Ho Kang golpes sig. conectados,39,39,True
+029f5c36820fdc09,R3 Kyung Ho Kang golpes sig. tentados,62,62,True
+029f5c36820fdc09,R3 Kyung Ho Kang quedas conectadas,0,0,True
+029f5c36820fdc09,R3 Kyung Ho Kang knockdowns,0,0,True
+029f5c36820fdc09,R3 Kyung Ho Kang controle (s),0,0,True
+029f5c36820fdc09,R3 Batgerel Danaa golpes sig. conectados,32,32,True
+029f5c36820fdc09,R3 Batgerel Danaa golpes sig. tentados,100,100,True
+029f5c36820fdc09,R3 Batgerel Danaa quedas conectadas,0,0,True
+029f5c36820fdc09,R3 Batgerel Danaa knockdowns,0,0,True
+029f5c36820fdc09,R3 Batgerel Danaa controle (s),2,2,True
+029f5c36820fdc09,total sig. atleta A,100,100,True
+029f5c36820fdc09,total sig. atleta B,109,109,True
+029f5c36820fdc09,classificação C/D/E,D,D,True
+0489b42ac0ab6d4b,atletas,Bryan Battle | Tresean Gore,Bryan Battle | Tresean Gore,True
+0489b42ac0ab6d4b,vencedor,Bryan Battle,Bryan Battle,True
+0489b42ac0ab6d4b,evento,UFC Fight Night: Hermansson vs. Strickland,UFC Fight Night: Hermansson vs. Strickland,True
+0489b42ac0ab6d4b,método,Unânime,Unânime,True
+0489b42ac0ab6d4b,encerramento,R3 5:00,R3 5:00,True
+0489b42ac0ab6d4b,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+0489b42ac0ab6d4b,R1 Tresean Gore golpes sig. conectados,15,15,True
+0489b42ac0ab6d4b,R1 Tresean Gore golpes sig. tentados,26,26,True
+0489b42ac0ab6d4b,R1 Tresean Gore quedas conectadas,0,0,True
+0489b42ac0ab6d4b,R1 Tresean Gore knockdowns,0,0,True
+0489b42ac0ab6d4b,R1 Tresean Gore controle (s),0,0,True
+0489b42ac0ab6d4b,R1 Bryan Battle golpes sig. conectados,50,50,True
+0489b42ac0ab6d4b,R1 Bryan Battle golpes sig. tentados,79,79,True
+0489b42ac0ab6d4b,R1 Bryan Battle quedas conectadas,0,0,True
+0489b42ac0ab6d4b,R1 Bryan Battle knockdowns,0,0,True
+0489b42ac0ab6d4b,R1 Bryan Battle controle (s),0,0,True
+0489b42ac0ab6d4b,R2 Tresean Gore golpes sig. conectados,27,27,True
+0489b42ac0ab6d4b,R2 Tresean Gore golpes sig. tentados,39,39,True
+0489b42ac0ab6d4b,R2 Tresean Gore quedas conectadas,1,1,True
+0489b42ac0ab6d4b,R2 Tresean Gore knockdowns,0,0,True
+0489b42ac0ab6d4b,R2 Tresean Gore controle (s),51,51,True
+0489b42ac0ab6d4b,R2 Bryan Battle golpes sig. conectados,29,29,True
+0489b42ac0ab6d4b,R2 Bryan Battle golpes sig. tentados,51,51,True
+0489b42ac0ab6d4b,R2 Bryan Battle quedas conectadas,1,1,True
+0489b42ac0ab6d4b,R2 Bryan Battle knockdowns,0,0,True
+0489b42ac0ab6d4b,R2 Bryan Battle controle (s),87,87,True
+0489b42ac0ab6d4b,R3 Tresean Gore golpes sig. conectados,15,15,True
+0489b42ac0ab6d4b,R3 Tresean Gore golpes sig. tentados,30,30,True
+0489b42ac0ab6d4b,R3 Tresean Gore quedas conectadas,1,1,True
+0489b42ac0ab6d4b,R3 Tresean Gore knockdowns,0,0,True
+0489b42ac0ab6d4b,R3 Tresean Gore controle (s),25,25,True
+0489b42ac0ab6d4b,R3 Bryan Battle golpes sig. conectados,33,33,True
+0489b42ac0ab6d4b,R3 Bryan Battle golpes sig. tentados,63,63,True
+0489b42ac0ab6d4b,R3 Bryan Battle quedas conectadas,0,0,True
+0489b42ac0ab6d4b,R3 Bryan Battle knockdowns,0,0,True
+0489b42ac0ab6d4b,R3 Bryan Battle controle (s),113,113,True
+0489b42ac0ab6d4b,total sig. atleta A,57,57,True
+0489b42ac0ab6d4b,total sig. atleta B,112,112,True
+0489b42ac0ab6d4b,classificação C/D/E,C,C,True
+06d9fb9c995f1e4f,atletas,Jeremiah Wells | Matthew Semelsberger,Jeremiah Wells | Matthew Semelsberger,True
+06d9fb9c995f1e4f,vencedor,Jeremiah Wells,Jeremiah Wells,True
+06d9fb9c995f1e4f,evento,UFC Fight Night: Pavlovich vs. Blaydes,UFC Fight Night: Pavlovich vs. Blaydes,True
+06d9fb9c995f1e4f,método,Dividida,Dividida,True
+06d9fb9c995f1e4f,encerramento,R3 5:00,R3 5:00,True
+06d9fb9c995f1e4f,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+06d9fb9c995f1e4f,R1 Jeremiah Wells golpes sig. conectados,17,17,True
+06d9fb9c995f1e4f,R1 Jeremiah Wells golpes sig. tentados,38,38,True
+06d9fb9c995f1e4f,R1 Jeremiah Wells quedas conectadas,2,2,True
+06d9fb9c995f1e4f,R1 Jeremiah Wells knockdowns,0,0,True
+06d9fb9c995f1e4f,R1 Jeremiah Wells controle (s),211,211,True
+06d9fb9c995f1e4f,R1 Matthew Semelsberger golpes sig. conectados,11,11,True
+06d9fb9c995f1e4f,R1 Matthew Semelsberger golpes sig. tentados,18,18,True
+06d9fb9c995f1e4f,R1 Matthew Semelsberger quedas conectadas,0,0,True
+06d9fb9c995f1e4f,R1 Matthew Semelsberger knockdowns,1,1,True
+06d9fb9c995f1e4f,R1 Matthew Semelsberger controle (s),59,59,True
+06d9fb9c995f1e4f,R2 Jeremiah Wells golpes sig. conectados,16,16,True
+06d9fb9c995f1e4f,R2 Jeremiah Wells golpes sig. tentados,33,33,True
+06d9fb9c995f1e4f,R2 Jeremiah Wells quedas conectadas,1,1,True
+06d9fb9c995f1e4f,R2 Jeremiah Wells knockdowns,0,0,True
+06d9fb9c995f1e4f,R2 Jeremiah Wells controle (s),189,189,True
+06d9fb9c995f1e4f,R2 Matthew Semelsberger golpes sig. conectados,6,6,True
+06d9fb9c995f1e4f,R2 Matthew Semelsberger golpes sig. tentados,12,12,True
+06d9fb9c995f1e4f,R2 Matthew Semelsberger quedas conectadas,0,0,True
+06d9fb9c995f1e4f,R2 Matthew Semelsberger knockdowns,1,1,True
+06d9fb9c995f1e4f,R2 Matthew Semelsberger controle (s),30,30,True
+06d9fb9c995f1e4f,R3 Jeremiah Wells golpes sig. conectados,3,3,True
+06d9fb9c995f1e4f,R3 Jeremiah Wells golpes sig. tentados,5,5,True
+06d9fb9c995f1e4f,R3 Jeremiah Wells quedas conectadas,3,3,True
+06d9fb9c995f1e4f,R3 Jeremiah Wells knockdowns,0,0,True
+06d9fb9c995f1e4f,R3 Jeremiah Wells controle (s),272,272,True
+06d9fb9c995f1e4f,R3 Matthew Semelsberger golpes sig. conectados,3,3,True
+06d9fb9c995f1e4f,R3 Matthew Semelsberger golpes sig. tentados,7,7,True
+06d9fb9c995f1e4f,R3 Matthew Semelsberger quedas conectadas,0,0,True
+06d9fb9c995f1e4f,R3 Matthew Semelsberger knockdowns,0,0,True
+06d9fb9c995f1e4f,R3 Matthew Semelsberger controle (s),0,0,True
+06d9fb9c995f1e4f,total sig. atleta A,36,36,True
+06d9fb9c995f1e4f,total sig. atleta B,20,20,True
+06d9fb9c995f1e4f,classificação C/D/E,C,C,True
+0732e6b6eb0a607d,atletas,Montse Rendon | Tamires Vidal,Montse Rendon | Tamires Vidal,True
+0732e6b6eb0a607d,vencedor,Montse Rendon,Montse Rendon,True
+0732e6b6eb0a607d,evento,UFC Fight Night: Fiziev vs. Gamrot,UFC Fight Night: Fiziev vs. Gamrot,True
+0732e6b6eb0a607d,método,Dividida,Dividida,True
+0732e6b6eb0a607d,encerramento,R3 5:00,R3 5:00,True
+0732e6b6eb0a607d,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+0732e6b6eb0a607d,R1 Tamires Vidal golpes sig. conectados,23,23,True
+0732e6b6eb0a607d,R1 Tamires Vidal golpes sig. tentados,40,40,True
+0732e6b6eb0a607d,R1 Tamires Vidal quedas conectadas,0,0,True
+0732e6b6eb0a607d,R1 Tamires Vidal knockdowns,0,0,True
+0732e6b6eb0a607d,R1 Tamires Vidal controle (s),54,54,True
+0732e6b6eb0a607d,R1 Montse Rendon golpes sig. conectados,17,17,True
+0732e6b6eb0a607d,R1 Montse Rendon golpes sig. tentados,54,54,True
+0732e6b6eb0a607d,R1 Montse Rendon quedas conectadas,0,0,True
+0732e6b6eb0a607d,R1 Montse Rendon knockdowns,0,0,True
+0732e6b6eb0a607d,R1 Montse Rendon controle (s),47,47,True
+0732e6b6eb0a607d,R2 Tamires Vidal golpes sig. conectados,21,21,True
+0732e6b6eb0a607d,R2 Tamires Vidal golpes sig. tentados,38,38,True
+0732e6b6eb0a607d,R2 Tamires Vidal quedas conectadas,0,0,True
+0732e6b6eb0a607d,R2 Tamires Vidal knockdowns,0,0,True
+0732e6b6eb0a607d,R2 Tamires Vidal controle (s),0,0,True
+0732e6b6eb0a607d,R2 Montse Rendon golpes sig. conectados,25,25,True
+0732e6b6eb0a607d,R2 Montse Rendon golpes sig. tentados,61,61,True
+0732e6b6eb0a607d,R2 Montse Rendon quedas conectadas,2,2,True
+0732e6b6eb0a607d,R2 Montse Rendon knockdowns,0,0,True
+0732e6b6eb0a607d,R2 Montse Rendon controle (s),103,103,True
+0732e6b6eb0a607d,R3 Tamires Vidal golpes sig. conectados,16,16,True
+0732e6b6eb0a607d,R3 Tamires Vidal golpes sig. tentados,31,31,True
+0732e6b6eb0a607d,R3 Tamires Vidal quedas conectadas,0,0,True
+0732e6b6eb0a607d,R3 Tamires Vidal knockdowns,0,0,True
+0732e6b6eb0a607d,R3 Tamires Vidal controle (s),0,0,True
+0732e6b6eb0a607d,R3 Montse Rendon golpes sig. conectados,27,27,True
+0732e6b6eb0a607d,R3 Montse Rendon golpes sig. tentados,67,67,True
+0732e6b6eb0a607d,R3 Montse Rendon quedas conectadas,1,1,True
+0732e6b6eb0a607d,R3 Montse Rendon knockdowns,0,0,True
+0732e6b6eb0a607d,R3 Montse Rendon controle (s),141,141,True
+0732e6b6eb0a607d,total sig. atleta A,60,60,True
+0732e6b6eb0a607d,total sig. atleta B,69,69,True
+0732e6b6eb0a607d,classificação C/D/E,C,C,True
+009feda296ae589c,atletas,Amanda Ribas | Viviane Araujo,Amanda Ribas | Viviane Araujo,True
+009feda296ae589c,vencedor,Amanda Ribas,Amanda Ribas,True
+009feda296ae589c,evento,UFC 285: Jones vs. Gane,UFC 285: Jones vs. Gane,True
+009feda296ae589c,método,Unânime,Unânime,True
+009feda296ae589c,encerramento,R3 5:00,R3 5:00,True
+009feda296ae589c,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+009feda296ae589c,R1 Viviane Araujo golpes sig. conectados,18,18,True
+009feda296ae589c,R1 Viviane Araujo golpes sig. tentados,48,48,True
+009feda296ae589c,R1 Viviane Araujo quedas conectadas,0,0,True
+009feda296ae589c,R1 Viviane Araujo knockdowns,0,0,True
+009feda296ae589c,R1 Viviane Araujo controle (s),0,0,True
+009feda296ae589c,R1 Amanda Ribas golpes sig. conectados,31,31,True
+009feda296ae589c,R1 Amanda Ribas golpes sig. tentados,71,71,True
+009feda296ae589c,R1 Amanda Ribas quedas conectadas,1,1,True
+009feda296ae589c,R1 Amanda Ribas knockdowns,0,0,True
+009feda296ae589c,R1 Amanda Ribas controle (s),145,145,True
+009feda296ae589c,R2 Viviane Araujo golpes sig. conectados,4,4,True
+009feda296ae589c,R2 Viviane Araujo golpes sig. tentados,8,8,True
+009feda296ae589c,R2 Viviane Araujo quedas conectadas,0,0,True
+009feda296ae589c,R2 Viviane Araujo knockdowns,0,0,True
+009feda296ae589c,R2 Viviane Araujo controle (s),0,0,True
+009feda296ae589c,R2 Amanda Ribas golpes sig. conectados,9,9,True
+009feda296ae589c,R2 Amanda Ribas golpes sig. tentados,15,15,True
+009feda296ae589c,R2 Amanda Ribas quedas conectadas,0,0,True
+009feda296ae589c,R2 Amanda Ribas knockdowns,0,0,True
+009feda296ae589c,R2 Amanda Ribas controle (s),280,280,True
+009feda296ae589c,R3 Viviane Araujo golpes sig. conectados,24,24,True
+009feda296ae589c,R3 Viviane Araujo golpes sig. tentados,59,59,True
+009feda296ae589c,R3 Viviane Araujo quedas conectadas,0,0,True
+009feda296ae589c,R3 Viviane Araujo knockdowns,0,0,True
+009feda296ae589c,R3 Viviane Araujo controle (s),0,0,True
+009feda296ae589c,R3 Amanda Ribas golpes sig. conectados,58,58,True
+009feda296ae589c,R3 Amanda Ribas golpes sig. tentados,97,97,True
+009feda296ae589c,R3 Amanda Ribas quedas conectadas,1,1,True
+009feda296ae589c,R3 Amanda Ribas knockdowns,0,0,True
+009feda296ae589c,R3 Amanda Ribas controle (s),75,75,True
+009feda296ae589c,total sig. atleta A,46,46,True
+009feda296ae589c,total sig. atleta B,98,98,True
+009feda296ae589c,classificação C/D/E,C,C,True
+0197a61472fc351d,atletas,Cameron Saaiman | Christian Rodriguez,Cameron Saaiman | Christian Rodriguez,True
+0197a61472fc351d,vencedor,Christian Rodriguez,Christian Rodriguez,True
+0197a61472fc351d,evento,UFC Fight Night: Yusuff vs. Barboza,UFC Fight Night: Yusuff vs. Barboza,True
+0197a61472fc351d,método,Unânime,Unânime,True
+0197a61472fc351d,encerramento,R3 5:00,R3 5:00,True
+0197a61472fc351d,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+0197a61472fc351d,R1 Christian Rodriguez golpes sig. conectados,22,22,True
+0197a61472fc351d,R1 Christian Rodriguez golpes sig. tentados,50,50,True
+0197a61472fc351d,R1 Christian Rodriguez quedas conectadas,1,1,True
+0197a61472fc351d,R1 Christian Rodriguez knockdowns,0,0,True
+0197a61472fc351d,R1 Christian Rodriguez controle (s),36,36,True
+0197a61472fc351d,R1 Cameron Saaiman golpes sig. conectados,27,27,True
+0197a61472fc351d,R1 Cameron Saaiman golpes sig. tentados,69,69,True
+0197a61472fc351d,R1 Cameron Saaiman quedas conectadas,0,0,True
+0197a61472fc351d,R1 Cameron Saaiman knockdowns,0,0,True
+0197a61472fc351d,R1 Cameron Saaiman controle (s),16,16,True
+0197a61472fc351d,R2 Christian Rodriguez golpes sig. conectados,19,19,True
+0197a61472fc351d,R2 Christian Rodriguez golpes sig. tentados,27,27,True
+0197a61472fc351d,R2 Christian Rodriguez quedas conectadas,1,1,True
+0197a61472fc351d,R2 Christian Rodriguez knockdowns,0,0,True
+0197a61472fc351d,R2 Christian Rodriguez controle (s),145,145,True
+0197a61472fc351d,R2 Cameron Saaiman golpes sig. conectados,8,8,True
+0197a61472fc351d,R2 Cameron Saaiman golpes sig. tentados,19,19,True
+0197a61472fc351d,R2 Cameron Saaiman quedas conectadas,0,0,True
+0197a61472fc351d,R2 Cameron Saaiman knockdowns,0,0,True
+0197a61472fc351d,R2 Cameron Saaiman controle (s),64,64,True
+0197a61472fc351d,R3 Christian Rodriguez golpes sig. conectados,42,42,True
+0197a61472fc351d,R3 Christian Rodriguez golpes sig. tentados,84,84,True
+0197a61472fc351d,R3 Christian Rodriguez quedas conectadas,1,1,True
+0197a61472fc351d,R3 Christian Rodriguez knockdowns,0,0,True
+0197a61472fc351d,R3 Christian Rodriguez controle (s),11,11,True
+0197a61472fc351d,R3 Cameron Saaiman golpes sig. conectados,38,38,True
+0197a61472fc351d,R3 Cameron Saaiman golpes sig. tentados,87,87,True
+0197a61472fc351d,R3 Cameron Saaiman quedas conectadas,0,0,True
+0197a61472fc351d,R3 Cameron Saaiman knockdowns,0,0,True
+0197a61472fc351d,R3 Cameron Saaiman controle (s),6,6,True
+0197a61472fc351d,total sig. atleta A,83,83,True
+0197a61472fc351d,total sig. atleta B,73,73,True
+0197a61472fc351d,classificação C/D/E,C,C,True
+01f7c28804746979,atletas,Arman Tsarukyan | Charles Oliveira,Arman Tsarukyan | Charles Oliveira,True
+01f7c28804746979,vencedor,Arman Tsarukyan,Arman Tsarukyan,True
+01f7c28804746979,evento,UFC 300: Pereira vs. Hill,UFC 300: Pereira vs. Hill,True
+01f7c28804746979,método,Dividida,Dividida,True
+01f7c28804746979,encerramento,R3 5:00,R3 5:00,True
+01f7c28804746979,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+01f7c28804746979,R1 Charles Oliveira golpes sig. conectados,9,9,True
+01f7c28804746979,R1 Charles Oliveira golpes sig. tentados,11,11,True
+01f7c28804746979,R1 Charles Oliveira quedas conectadas,0,0,True
+01f7c28804746979,R1 Charles Oliveira knockdowns,0,0,True
+01f7c28804746979,R1 Charles Oliveira controle (s),104,104,True
+01f7c28804746979,R1 Arman Tsarukyan golpes sig. conectados,9,9,True
+01f7c28804746979,R1 Arman Tsarukyan golpes sig. tentados,16,16,True
+01f7c28804746979,R1 Arman Tsarukyan quedas conectadas,0,0,True
+01f7c28804746979,R1 Arman Tsarukyan knockdowns,0,0,True
+01f7c28804746979,R1 Arman Tsarukyan controle (s),162,162,True
+01f7c28804746979,R2 Charles Oliveira golpes sig. conectados,5,5,True
+01f7c28804746979,R2 Charles Oliveira golpes sig. tentados,9,9,True
+01f7c28804746979,R2 Charles Oliveira quedas conectadas,0,0,True
+01f7c28804746979,R2 Charles Oliveira knockdowns,0,0,True
+01f7c28804746979,R2 Charles Oliveira controle (s),0,0,True
+01f7c28804746979,R2 Arman Tsarukyan golpes sig. conectados,22,22,True
+01f7c28804746979,R2 Arman Tsarukyan golpes sig. tentados,36,36,True
+01f7c28804746979,R2 Arman Tsarukyan quedas conectadas,1,1,True
+01f7c28804746979,R2 Arman Tsarukyan knockdowns,0,0,True
+01f7c28804746979,R2 Arman Tsarukyan controle (s),229,229,True
+01f7c28804746979,R3 Charles Oliveira golpes sig. conectados,5,5,True
+01f7c28804746979,R3 Charles Oliveira golpes sig. tentados,17,17,True
+01f7c28804746979,R3 Charles Oliveira quedas conectadas,0,0,True
+01f7c28804746979,R3 Charles Oliveira knockdowns,0,0,True
+01f7c28804746979,R3 Charles Oliveira controle (s),48,48,True
+01f7c28804746979,R3 Arman Tsarukyan golpes sig. conectados,18,18,True
+01f7c28804746979,R3 Arman Tsarukyan golpes sig. tentados,31,31,True
+01f7c28804746979,R3 Arman Tsarukyan quedas conectadas,1,1,True
+01f7c28804746979,R3 Arman Tsarukyan knockdowns,0,0,True
+01f7c28804746979,R3 Arman Tsarukyan controle (s),130,130,True
+01f7c28804746979,total sig. atleta A,19,19,True
+01f7c28804746979,total sig. atleta B,49,49,True
+01f7c28804746979,classificação C/D/E,C,C,True
+059f5cf0e9e37627,atletas,Dan Hooker | Mateusz Gamrot,Dan Hooker | Mateusz Gamrot,True
+059f5cf0e9e37627,vencedor,Dan Hooker,Dan Hooker,True
+059f5cf0e9e37627,evento,UFC 305: Du Plessis vs. Adesanya,UFC 305: Du Plessis vs. Adesanya,True
+059f5cf0e9e37627,método,Dividida,Dividida,True
+059f5cf0e9e37627,encerramento,R3 5:00,R3 5:00,True
+059f5cf0e9e37627,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+059f5cf0e9e37627,R1 Mateusz Gamrot golpes sig. conectados,26,26,True
+059f5cf0e9e37627,R1 Mateusz Gamrot golpes sig. tentados,54,54,True
+059f5cf0e9e37627,R1 Mateusz Gamrot quedas conectadas,2,2,True
+059f5cf0e9e37627,R1 Mateusz Gamrot knockdowns,0,0,True
+059f5cf0e9e37627,R1 Mateusz Gamrot controle (s),91,91,True
+059f5cf0e9e37627,R1 Dan Hooker golpes sig. conectados,20,20,True
+059f5cf0e9e37627,R1 Dan Hooker golpes sig. tentados,43,43,True
+059f5cf0e9e37627,R1 Dan Hooker quedas conectadas,0,0,True
+059f5cf0e9e37627,R1 Dan Hooker knockdowns,0,0,True
+059f5cf0e9e37627,R1 Dan Hooker controle (s),17,17,True
+059f5cf0e9e37627,R2 Mateusz Gamrot golpes sig. conectados,11,11,True
+059f5cf0e9e37627,R2 Mateusz Gamrot golpes sig. tentados,17,17,True
+059f5cf0e9e37627,R2 Mateusz Gamrot quedas conectadas,2,2,True
+059f5cf0e9e37627,R2 Mateusz Gamrot knockdowns,0,0,True
+059f5cf0e9e37627,R2 Mateusz Gamrot controle (s),157,157,True
+059f5cf0e9e37627,R2 Dan Hooker golpes sig. conectados,17,17,True
+059f5cf0e9e37627,R2 Dan Hooker golpes sig. tentados,34,34,True
+059f5cf0e9e37627,R2 Dan Hooker quedas conectadas,0,0,True
+059f5cf0e9e37627,R2 Dan Hooker knockdowns,0,0,True
+059f5cf0e9e37627,R2 Dan Hooker controle (s),44,44,True
+059f5cf0e9e37627,R3 Mateusz Gamrot golpes sig. conectados,27,27,True
+059f5cf0e9e37627,R3 Mateusz Gamrot golpes sig. tentados,58,58,True
+059f5cf0e9e37627,R3 Mateusz Gamrot quedas conectadas,1,1,True
+059f5cf0e9e37627,R3 Mateusz Gamrot knockdowns,0,0,True
+059f5cf0e9e37627,R3 Mateusz Gamrot controle (s),51,51,True
+059f5cf0e9e37627,R3 Dan Hooker golpes sig. conectados,28,28,True
+059f5cf0e9e37627,R3 Dan Hooker golpes sig. tentados,66,66,True
+059f5cf0e9e37627,R3 Dan Hooker quedas conectadas,0,0,True
+059f5cf0e9e37627,R3 Dan Hooker knockdowns,0,0,True
+059f5cf0e9e37627,R3 Dan Hooker controle (s),27,27,True
+059f5cf0e9e37627,total sig. atleta A,64,64,True
+059f5cf0e9e37627,total sig. atleta B,65,65,True
+059f5cf0e9e37627,classificação C/D/E,C,C,True
+01432891260084a4,atletas,Paulo Costa | Robert Whittaker,Paulo Costa | Robert Whittaker,True
+01432891260084a4,vencedor,Robert Whittaker,Robert Whittaker,True
+01432891260084a4,evento,UFC 298: Volkanovski vs. Topuria,UFC 298: Volkanovski vs. Topuria,True
+01432891260084a4,método,Unânime,Unânime,True
+01432891260084a4,encerramento,R3 5:00,R3 5:00,True
+01432891260084a4,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+01432891260084a4,R1 Robert Whittaker golpes sig. conectados,38,38,True
+01432891260084a4,R1 Robert Whittaker golpes sig. tentados,62,62,True
+01432891260084a4,R1 Robert Whittaker quedas conectadas,0,0,True
+01432891260084a4,R1 Robert Whittaker knockdowns,0,0,True
+01432891260084a4,R1 Robert Whittaker controle (s),0,0,True
+01432891260084a4,R1 Paulo Costa golpes sig. conectados,27,27,True
+01432891260084a4,R1 Paulo Costa golpes sig. tentados,49,49,True
+01432891260084a4,R1 Paulo Costa quedas conectadas,0,0,True
+01432891260084a4,R1 Paulo Costa knockdowns,0,0,True
+01432891260084a4,R1 Paulo Costa controle (s),0,0,True
+01432891260084a4,R2 Robert Whittaker golpes sig. conectados,32,32,True
+01432891260084a4,R2 Robert Whittaker golpes sig. tentados,55,55,True
+01432891260084a4,R2 Robert Whittaker quedas conectadas,0,0,True
+01432891260084a4,R2 Robert Whittaker knockdowns,0,0,True
+01432891260084a4,R2 Robert Whittaker controle (s),0,0,True
+01432891260084a4,R2 Paulo Costa golpes sig. conectados,26,26,True
+01432891260084a4,R2 Paulo Costa golpes sig. tentados,54,54,True
+01432891260084a4,R2 Paulo Costa quedas conectadas,0,0,True
+01432891260084a4,R2 Paulo Costa knockdowns,0,0,True
+01432891260084a4,R2 Paulo Costa controle (s),0,0,True
+01432891260084a4,R3 Robert Whittaker golpes sig. conectados,25,25,True
+01432891260084a4,R3 Robert Whittaker golpes sig. tentados,58,58,True
+01432891260084a4,R3 Robert Whittaker quedas conectadas,0,0,True
+01432891260084a4,R3 Robert Whittaker knockdowns,0,0,True
+01432891260084a4,R3 Robert Whittaker controle (s),0,0,True
+01432891260084a4,R3 Paulo Costa golpes sig. conectados,14,14,True
+01432891260084a4,R3 Paulo Costa golpes sig. tentados,48,48,True
+01432891260084a4,R3 Paulo Costa quedas conectadas,0,0,True
+01432891260084a4,R3 Paulo Costa knockdowns,0,0,True
+01432891260084a4,R3 Paulo Costa controle (s),0,0,True
+01432891260084a4,total sig. atleta A,95,95,True
+01432891260084a4,total sig. atleta B,67,67,True
+01432891260084a4,classificação C/D/E,C,C,True
+02ec66f311dce539,atletas,Carlos Ulberg | Volkan Oezdemir,Carlos Ulberg | Volkan Oezdemir,True
+02ec66f311dce539,vencedor,Carlos Ulberg,Carlos Ulberg,True
+02ec66f311dce539,evento,UFC Fight Night: Yan vs. Figueiredo,UFC Fight Night: Yan vs. Figueiredo,True
+02ec66f311dce539,método,Unânime,Unânime,True
+02ec66f311dce539,encerramento,R3 5:00,R3 5:00,True
+02ec66f311dce539,formato,3 Rnd (5-5-5),3 Rnd (5-5-5),True
+02ec66f311dce539,R1 Volkan Oezdemir golpes sig. conectados,29,29,True
+02ec66f311dce539,R1 Volkan Oezdemir golpes sig. tentados,51,51,True
+02ec66f311dce539,R1 Volkan Oezdemir quedas conectadas,0,0,True
+02ec66f311dce539,R1 Volkan Oezdemir knockdowns,0,0,True
+02ec66f311dce539,R1 Volkan Oezdemir controle (s),0,0,True
+02ec66f311dce539,R1 Carlos Ulberg golpes sig. conectados,24,24,True
+02ec66f311dce539,R1 Carlos Ulberg golpes sig. tentados,60,60,True
+02ec66f311dce539,R1 Carlos Ulberg quedas conectadas,0,0,True
+02ec66f311dce539,R1 Carlos Ulberg knockdowns,0,0,True
+02ec66f311dce539,R1 Carlos Ulberg controle (s),0,0,True
+02ec66f311dce539,R2 Volkan Oezdemir golpes sig. conectados,28,28,True
+02ec66f311dce539,R2 Volkan Oezdemir golpes sig. tentados,59,59,True
+02ec66f311dce539,R2 Volkan Oezdemir quedas conectadas,0,0,True
+02ec66f311dce539,R2 Volkan Oezdemir knockdowns,0,0,True
+02ec66f311dce539,R2 Volkan Oezdemir controle (s),0,0,True
+02ec66f311dce539,R2 Carlos Ulberg golpes sig. conectados,29,29,True
+02ec66f311dce539,R2 Carlos Ulberg golpes sig. tentados,60,60,True
+02ec66f311dce539,R2 Carlos Ulberg quedas conectadas,0,0,True
+02ec66f311dce539,R2 Carlos Ulberg knockdowns,0,0,True
+02ec66f311dce539,R2 Carlos Ulberg controle (s),0,0,True
+02ec66f311dce539,R3 Volkan Oezdemir golpes sig. conectados,39,39,True
+02ec66f311dce539,R3 Volkan Oezdemir golpes sig. tentados,73,73,True
+02ec66f311dce539,R3 Volkan Oezdemir quedas conectadas,0,0,True
+02ec66f311dce539,R3 Volkan Oezdemir knockdowns,0,0,True
+02ec66f311dce539,R3 Volkan Oezdemir controle (s),3,3,True
+02ec66f311dce539,R3 Carlos Ulberg golpes sig. conectados,45,45,True
+02ec66f311dce539,R3 Carlos Ulberg golpes sig. tentados,84,84,True
+02ec66f311dce539,R3 Carlos Ulberg quedas conectadas,0,0,True
+02ec66f311dce539,R3 Carlos Ulberg knockdowns,0,0,True
+02ec66f311dce539,R3 Carlos Ulberg controle (s),0,0,True
+02ec66f311dce539,total sig. atleta A,96,96,True
+02ec66f311dce539,total sig. atleta B,98,98,True
+02ec66f311dce539,classificação C/D/E,C,C,True

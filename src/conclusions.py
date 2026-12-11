@@ -57,8 +57,8 @@ def build():
          'A base relacional foi integrada; concordâncias, divergências, empates e denominadores foram calculados; '
          'as decisões foram comparadas no conjunto e em cada ano; o painel permite consultar luta e rounds. '
          'As consultas foram reconciliadas internamente, '
-         'mas a conferência dos campos das 12 fichas oficiais segue pendente por bloqueio de acesso. '
-         'Os resultados referem-se ao espelho versionado e devem ser revistos se essa conferência identificar discrepâncias.'),
+         'e as 12 fichas oficiais da amostra (duas por ano e tipo de decisão) foram conferidas no UFCStats em 10/12/2026: '
+         '468 campos comparados, sem divergências. A conferência é amostral; o restante da base vem do espelho versionado.'),
         ('Papel complementar do Analytics',
          'O modelo com sete variáveis acrescenta uma análise preditiva retrospectiva. '
          'O ganho de 5,26 p.p. tem IC 95% pareado de 0,40 a 10,12 p.p. e McNemar exato p=0,0470, evidência exploratória limítrofe. Os 13 acertos líquidos adicionais ocorreram nas unânimes. Nas divididas, o ganho foi zero e a AUC foi 0,576. Precisão e recall por limiar são apresentados na aba do modelo; não foi escolhido limiar operacional no teste. '

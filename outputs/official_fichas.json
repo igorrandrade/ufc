@@ -1,0 +1,1011 @@
+{
+ "captured_at": "2026-12-10",
+ "source": "UFCStats (fonte primária), página fight-details de cada luta",
+ "capture_method": "Página aberta em navegador (a verificação de navegador do site bloqueia acesso por script); tabela 'Totals > Per round' transcrita sem edição.",
+ "sample_rule": "12 fichas de data/processed/source_check_sample.csv: duas por ano (2022, 2023, 2024) e tipo de decisão (unânime, dividida).",
+ "bouts": [
+  {
+   "bout_id": "0366e183296fea07",
+   "url": "http://ufcstats.com/fight-details/0366e183296fea07",
+   "event": "UFC 277: Pena vs. Nunes 2",
+   "fighters": [
+    {
+     "name": "Joselyne Edwards",
+     "result": "W"
+    },
+    {
+     "name": "Ji Yeon Kim",
+     "result": "L"
+    }
+   ],
+   "method": "Decision - Split",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Joselyne Edwards",
+     "kd": 0,
+     "sig_landed": 33,
+     "sig_attempted": 83,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:16"
+    },
+    {
+     "round": 1,
+     "fighter": "Ji Yeon Kim",
+     "kd": 0,
+     "sig_landed": 19,
+     "sig_attempted": 53,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Joselyne Edwards",
+     "kd": 0,
+     "sig_landed": 34,
+     "sig_attempted": 80,
+     "td_landed": 0,
+     "td_attempted": 1,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Ji Yeon Kim",
+     "kd": 0,
+     "sig_landed": 32,
+     "sig_attempted": 79,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 3,
+     "fighter": "Joselyne Edwards",
+     "kd": 0,
+     "sig_landed": 34,
+     "sig_attempted": 71,
+     "td_landed": 1,
+     "td_attempted": 2,
+     "control": "1:45"
+    },
+    {
+     "round": 3,
+     "fighter": "Ji Yeon Kim",
+     "kd": 0,
+     "sig_landed": 27,
+     "sig_attempted": 61,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:19"
+    }
+   ]
+  },
+  {
+   "bout_id": "04e2d50c24a88dbd",
+   "url": "http://ufcstats.com/fight-details/04e2d50c24a88dbd",
+   "event": "UFC Fight Night: Walker vs. Hill",
+   "fighters": [
+    {
+     "name": "Joaquin Buckley",
+     "result": "W"
+    },
+    {
+     "name": "Abdul Razak Alhassan",
+     "result": "L"
+    }
+   ],
+   "method": "Decision - Split",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Joaquin Buckley",
+     "kd": 0,
+     "sig_landed": 16,
+     "sig_attempted": 54,
+     "td_landed": 3,
+     "td_attempted": 4,
+     "control": "0:48"
+    },
+    {
+     "round": 1,
+     "fighter": "Abdul Razak Alhassan",
+     "kd": 0,
+     "sig_landed": 14,
+     "sig_attempted": 27,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:13"
+    },
+    {
+     "round": 2,
+     "fighter": "Joaquin Buckley",
+     "kd": 0,
+     "sig_landed": 26,
+     "sig_attempted": 68,
+     "td_landed": 2,
+     "td_attempted": 4,
+     "control": "0:55"
+    },
+    {
+     "round": 2,
+     "fighter": "Abdul Razak Alhassan",
+     "kd": 0,
+     "sig_landed": 9,
+     "sig_attempted": 26,
+     "td_landed": 0,
+     "td_attempted": 1,
+     "control": "0:12"
+    },
+    {
+     "round": 3,
+     "fighter": "Joaquin Buckley",
+     "kd": 0,
+     "sig_landed": 9,
+     "sig_attempted": 31,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:22"
+    },
+    {
+     "round": 3,
+     "fighter": "Abdul Razak Alhassan",
+     "kd": 0,
+     "sig_landed": 23,
+     "sig_attempted": 41,
+     "td_landed": 3,
+     "td_attempted": 3,
+     "control": "3:09"
+    }
+   ]
+  },
+  {
+   "bout_id": "029f5c36820fdc09",
+   "url": "http://ufcstats.com/fight-details/029f5c36820fdc09",
+   "event": "UFC 275: Teixeira vs. Prochazka",
+   "fighters": [
+    {
+     "name": "Kyung Ho Kang",
+     "result": "W"
+    },
+    {
+     "name": "Batgerel Danaa",
+     "result": "L"
+    }
+   ],
+   "method": "Decision - Unanimous",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Kyung Ho Kang",
+     "kd": 0,
+     "sig_landed": 28,
+     "sig_attempted": 41,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 1,
+     "fighter": "Batgerel Danaa",
+     "kd": 0,
+     "sig_landed": 34,
+     "sig_attempted": 84,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:01"
+    },
+    {
+     "round": 2,
+     "fighter": "Kyung Ho Kang",
+     "kd": 0,
+     "sig_landed": 33,
+     "sig_attempted": 52,
+     "td_landed": 0,
+     "td_attempted": 2,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Batgerel Danaa",
+     "kd": 0,
+     "sig_landed": 43,
+     "sig_attempted": 100,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 3,
+     "fighter": "Kyung Ho Kang",
+     "kd": 0,
+     "sig_landed": 39,
+     "sig_attempted": 62,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 3,
+     "fighter": "Batgerel Danaa",
+     "kd": 0,
+     "sig_landed": 32,
+     "sig_attempted": 100,
+     "td_landed": 0,
+     "td_attempted": 1,
+     "control": "0:02"
+    }
+   ]
+  },
+  {
+   "bout_id": "0489b42ac0ab6d4b",
+   "url": "http://ufcstats.com/fight-details/0489b42ac0ab6d4b",
+   "event": "UFC Fight Night: Hermansson vs. Strickland",
+   "fighters": [
+    {
+     "name": "Tresean Gore",
+     "result": "L"
+    },
+    {
+     "name": "Bryan Battle",
+     "result": "W"
+    }
+   ],
+   "method": "Decision - Unanimous",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Tresean Gore",
+     "kd": 0,
+     "sig_landed": 15,
+     "sig_attempted": 26,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 1,
+     "fighter": "Bryan Battle",
+     "kd": 0,
+     "sig_landed": 50,
+     "sig_attempted": 79,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Tresean Gore",
+     "kd": 0,
+     "sig_landed": 27,
+     "sig_attempted": 39,
+     "td_landed": 1,
+     "td_attempted": 1,
+     "control": "0:51"
+    },
+    {
+     "round": 2,
+     "fighter": "Bryan Battle",
+     "kd": 0,
+     "sig_landed": 29,
+     "sig_attempted": 51,
+     "td_landed": 1,
+     "td_attempted": 5,
+     "control": "1:27"
+    },
+    {
+     "round": 3,
+     "fighter": "Tresean Gore",
+     "kd": 0,
+     "sig_landed": 15,
+     "sig_attempted": 30,
+     "td_landed": 1,
+     "td_attempted": 2,
+     "control": "0:25"
+    },
+    {
+     "round": 3,
+     "fighter": "Bryan Battle",
+     "kd": 0,
+     "sig_landed": 33,
+     "sig_attempted": 63,
+     "td_landed": 0,
+     "td_attempted": 3,
+     "control": "1:53"
+    }
+   ]
+  },
+  {
+   "bout_id": "06d9fb9c995f1e4f",
+   "url": "http://ufcstats.com/fight-details/06d9fb9c995f1e4f",
+   "event": "UFC Fight Night: Pavlovich vs. Blaydes",
+   "fighters": [
+    {
+     "name": "Jeremiah Wells",
+     "result": "W"
+    },
+    {
+     "name": "Matthew Semelsberger",
+     "result": "L"
+    }
+   ],
+   "method": "Decision - Split",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Jeremiah Wells",
+     "kd": 0,
+     "sig_landed": 17,
+     "sig_attempted": 38,
+     "td_landed": 2,
+     "td_attempted": 4,
+     "control": "3:31"
+    },
+    {
+     "round": 1,
+     "fighter": "Matthew Semelsberger",
+     "kd": 1,
+     "sig_landed": 11,
+     "sig_attempted": 18,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:59"
+    },
+    {
+     "round": 2,
+     "fighter": "Jeremiah Wells",
+     "kd": 0,
+     "sig_landed": 16,
+     "sig_attempted": 33,
+     "td_landed": 1,
+     "td_attempted": 2,
+     "control": "3:09"
+    },
+    {
+     "round": 2,
+     "fighter": "Matthew Semelsberger",
+     "kd": 1,
+     "sig_landed": 6,
+     "sig_attempted": 12,
+     "td_landed": 0,
+     "td_attempted": 1,
+     "control": "0:30"
+    },
+    {
+     "round": 3,
+     "fighter": "Jeremiah Wells",
+     "kd": 0,
+     "sig_landed": 3,
+     "sig_attempted": 5,
+     "td_landed": 3,
+     "td_attempted": 4,
+     "control": "4:32"
+    },
+    {
+     "round": 3,
+     "fighter": "Matthew Semelsberger",
+     "kd": 0,
+     "sig_landed": 3,
+     "sig_attempted": 7,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    }
+   ]
+  },
+  {
+   "bout_id": "0732e6b6eb0a607d",
+   "url": "http://ufcstats.com/fight-details/0732e6b6eb0a607d",
+   "event": "UFC Fight Night: Fiziev vs. Gamrot",
+   "fighters": [
+    {
+     "name": "Tamires Vidal",
+     "result": "L"
+    },
+    {
+     "name": "Montse Rendon",
+     "result": "W"
+    }
+   ],
+   "method": "Decision - Split",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Tamires Vidal",
+     "kd": 0,
+     "sig_landed": 23,
+     "sig_attempted": 40,
+     "td_landed": 0,
+     "td_attempted": 3,
+     "control": "0:54"
+    },
+    {
+     "round": 1,
+     "fighter": "Montse Rendon",
+     "kd": 0,
+     "sig_landed": 17,
+     "sig_attempted": 54,
+     "td_landed": 0,
+     "td_attempted": 1,
+     "control": "0:47"
+    },
+    {
+     "round": 2,
+     "fighter": "Tamires Vidal",
+     "kd": 0,
+     "sig_landed": 21,
+     "sig_attempted": 38,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Montse Rendon",
+     "kd": 0,
+     "sig_landed": 25,
+     "sig_attempted": 61,
+     "td_landed": 2,
+     "td_attempted": 2,
+     "control": "1:43"
+    },
+    {
+     "round": 3,
+     "fighter": "Tamires Vidal",
+     "kd": 0,
+     "sig_landed": 16,
+     "sig_attempted": 31,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 3,
+     "fighter": "Montse Rendon",
+     "kd": 0,
+     "sig_landed": 27,
+     "sig_attempted": 67,
+     "td_landed": 1,
+     "td_attempted": 2,
+     "control": "2:21"
+    }
+   ]
+  },
+  {
+   "bout_id": "009feda296ae589c",
+   "url": "http://ufcstats.com/fight-details/009feda296ae589c",
+   "event": "UFC 285: Jones vs. Gane",
+   "fighters": [
+    {
+     "name": "Viviane Araujo",
+     "result": "L"
+    },
+    {
+     "name": "Amanda Ribas",
+     "result": "W"
+    }
+   ],
+   "method": "Decision - Unanimous",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Viviane Araujo",
+     "kd": 0,
+     "sig_landed": 18,
+     "sig_attempted": 48,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 1,
+     "fighter": "Amanda Ribas",
+     "kd": 0,
+     "sig_landed": 31,
+     "sig_attempted": 71,
+     "td_landed": 1,
+     "td_attempted": 1,
+     "control": "2:25"
+    },
+    {
+     "round": 2,
+     "fighter": "Viviane Araujo",
+     "kd": 0,
+     "sig_landed": 4,
+     "sig_attempted": 8,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Amanda Ribas",
+     "kd": 0,
+     "sig_landed": 9,
+     "sig_attempted": 15,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "4:40"
+    },
+    {
+     "round": 3,
+     "fighter": "Viviane Araujo",
+     "kd": 0,
+     "sig_landed": 24,
+     "sig_attempted": 59,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 3,
+     "fighter": "Amanda Ribas",
+     "kd": 0,
+     "sig_landed": 58,
+     "sig_attempted": 97,
+     "td_landed": 1,
+     "td_attempted": 1,
+     "control": "1:15"
+    }
+   ]
+  },
+  {
+   "bout_id": "0197a61472fc351d",
+   "url": "http://ufcstats.com/fight-details/0197a61472fc351d",
+   "event": "UFC Fight Night: Yusuff vs. Barboza",
+   "fighters": [
+    {
+     "name": "Christian Rodriguez",
+     "result": "W"
+    },
+    {
+     "name": "Cameron Saaiman",
+     "result": "L"
+    }
+   ],
+   "method": "Decision - Unanimous",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Christian Rodriguez",
+     "kd": 0,
+     "sig_landed": 22,
+     "sig_attempted": 50,
+     "td_landed": 1,
+     "td_attempted": 4,
+     "control": "0:36"
+    },
+    {
+     "round": 1,
+     "fighter": "Cameron Saaiman",
+     "kd": 0,
+     "sig_landed": 27,
+     "sig_attempted": 69,
+     "td_landed": 0,
+     "td_attempted": 2,
+     "control": "0:16"
+    },
+    {
+     "round": 2,
+     "fighter": "Christian Rodriguez",
+     "kd": 0,
+     "sig_landed": 19,
+     "sig_attempted": 27,
+     "td_landed": 1,
+     "td_attempted": 1,
+     "control": "2:25"
+    },
+    {
+     "round": 2,
+     "fighter": "Cameron Saaiman",
+     "kd": 0,
+     "sig_landed": 8,
+     "sig_attempted": 19,
+     "td_landed": 0,
+     "td_attempted": 2,
+     "control": "1:04"
+    },
+    {
+     "round": 3,
+     "fighter": "Christian Rodriguez",
+     "kd": 0,
+     "sig_landed": 42,
+     "sig_attempted": 84,
+     "td_landed": 1,
+     "td_attempted": 1,
+     "control": "0:11"
+    },
+    {
+     "round": 3,
+     "fighter": "Cameron Saaiman",
+     "kd": 0,
+     "sig_landed": 38,
+     "sig_attempted": 87,
+     "td_landed": 0,
+     "td_attempted": 1,
+     "control": "0:06"
+    }
+   ]
+  },
+  {
+   "bout_id": "01f7c28804746979",
+   "url": "http://ufcstats.com/fight-details/01f7c28804746979",
+   "event": "UFC 300: Pereira vs. Hill",
+   "fighters": [
+    {
+     "name": "Charles Oliveira",
+     "result": "L"
+    },
+    {
+     "name": "Arman Tsarukyan",
+     "result": "W"
+    }
+   ],
+   "method": "Decision - Split",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Charles Oliveira",
+     "kd": 0,
+     "sig_landed": 9,
+     "sig_attempted": 11,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "1:44"
+    },
+    {
+     "round": 1,
+     "fighter": "Arman Tsarukyan",
+     "kd": 0,
+     "sig_landed": 9,
+     "sig_attempted": 16,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "2:42"
+    },
+    {
+     "round": 2,
+     "fighter": "Charles Oliveira",
+     "kd": 0,
+     "sig_landed": 5,
+     "sig_attempted": 9,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Arman Tsarukyan",
+     "kd": 0,
+     "sig_landed": 22,
+     "sig_attempted": 36,
+     "td_landed": 1,
+     "td_attempted": 2,
+     "control": "3:49"
+    },
+    {
+     "round": 3,
+     "fighter": "Charles Oliveira",
+     "kd": 0,
+     "sig_landed": 5,
+     "sig_attempted": 17,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:48"
+    },
+    {
+     "round": 3,
+     "fighter": "Arman Tsarukyan",
+     "kd": 0,
+     "sig_landed": 18,
+     "sig_attempted": 31,
+     "td_landed": 1,
+     "td_attempted": 2,
+     "control": "2:10"
+    }
+   ]
+  },
+  {
+   "bout_id": "059f5cf0e9e37627",
+   "url": "http://ufcstats.com/fight-details/059f5cf0e9e37627",
+   "event": "UFC 305: Du Plessis vs. Adesanya",
+   "fighters": [
+    {
+     "name": "Mateusz Gamrot",
+     "result": "L"
+    },
+    {
+     "name": "Dan Hooker",
+     "result": "W"
+    }
+   ],
+   "method": "Decision - Split",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Mateusz Gamrot",
+     "kd": 0,
+     "sig_landed": 26,
+     "sig_attempted": 54,
+     "td_landed": 2,
+     "td_attempted": 4,
+     "control": "1:31"
+    },
+    {
+     "round": 1,
+     "fighter": "Dan Hooker",
+     "kd": 0,
+     "sig_landed": 20,
+     "sig_attempted": 43,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:17"
+    },
+    {
+     "round": 2,
+     "fighter": "Mateusz Gamrot",
+     "kd": 0,
+     "sig_landed": 11,
+     "sig_attempted": 17,
+     "td_landed": 2,
+     "td_attempted": 4,
+     "control": "2:37"
+    },
+    {
+     "round": 2,
+     "fighter": "Dan Hooker",
+     "kd": 0,
+     "sig_landed": 17,
+     "sig_attempted": 34,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:44"
+    },
+    {
+     "round": 3,
+     "fighter": "Mateusz Gamrot",
+     "kd": 0,
+     "sig_landed": 27,
+     "sig_attempted": 58,
+     "td_landed": 1,
+     "td_attempted": 7,
+     "control": "0:51"
+    },
+    {
+     "round": 3,
+     "fighter": "Dan Hooker",
+     "kd": 0,
+     "sig_landed": 28,
+     "sig_attempted": 66,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:27"
+    }
+   ]
+  },
+  {
+   "bout_id": "01432891260084a4",
+   "url": "http://ufcstats.com/fight-details/01432891260084a4",
+   "event": "UFC 298: Volkanovski vs. Topuria",
+   "fighters": [
+    {
+     "name": "Robert Whittaker",
+     "result": "W"
+    },
+    {
+     "name": "Paulo Costa",
+     "result": "L"
+    }
+   ],
+   "method": "Decision - Unanimous",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Robert Whittaker",
+     "kd": 0,
+     "sig_landed": 38,
+     "sig_attempted": 62,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 1,
+     "fighter": "Paulo Costa",
+     "kd": 0,
+     "sig_landed": 27,
+     "sig_attempted": 49,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Robert Whittaker",
+     "kd": 0,
+     "sig_landed": 32,
+     "sig_attempted": 55,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Paulo Costa",
+     "kd": 0,
+     "sig_landed": 26,
+     "sig_attempted": 54,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 3,
+     "fighter": "Robert Whittaker",
+     "kd": 0,
+     "sig_landed": 25,
+     "sig_attempted": 58,
+     "td_landed": 0,
+     "td_attempted": 1,
+     "control": "0:00"
+    },
+    {
+     "round": 3,
+     "fighter": "Paulo Costa",
+     "kd": 0,
+     "sig_landed": 14,
+     "sig_attempted": 48,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    }
+   ]
+  },
+  {
+   "bout_id": "02ec66f311dce539",
+   "url": "http://ufcstats.com/fight-details/02ec66f311dce539",
+   "event": "UFC Fight Night: Yan vs. Figueiredo",
+   "fighters": [
+    {
+     "name": "Volkan Oezdemir",
+     "result": "L"
+    },
+    {
+     "name": "Carlos Ulberg",
+     "result": "W"
+    }
+   ],
+   "method": "Decision - Unanimous",
+   "final_round": 3,
+   "final_time": "5:00",
+   "time_format": "3 Rnd (5-5-5)",
+   "rounds": [
+    {
+     "round": 1,
+     "fighter": "Volkan Oezdemir",
+     "kd": 0,
+     "sig_landed": 29,
+     "sig_attempted": 51,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 1,
+     "fighter": "Carlos Ulberg",
+     "kd": 0,
+     "sig_landed": 24,
+     "sig_attempted": 60,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Volkan Oezdemir",
+     "kd": 0,
+     "sig_landed": 28,
+     "sig_attempted": 59,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 2,
+     "fighter": "Carlos Ulberg",
+     "kd": 0,
+     "sig_landed": 29,
+     "sig_attempted": 60,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    },
+    {
+     "round": 3,
+     "fighter": "Volkan Oezdemir",
+     "kd": 0,
+     "sig_landed": 39,
+     "sig_attempted": 73,
+     "td_landed": 0,
+     "td_attempted": 2,
+     "control": "0:03"
+    },
+    {
+     "round": 3,
+     "fighter": "Carlos Ulberg",
+     "kd": 0,
+     "sig_landed": 45,
+     "sig_attempted": 84,
+     "td_landed": 0,
+     "td_attempted": 0,
+     "control": "0:00"
+    }
+   ]
+  }
+ ],
+ "illustrative_case": {
+  "bout_id": "697efaf0d162e877",
+  "url": "http://ufcstats.com/fight-details/697efaf0d162e877",
+  "event": "Noche UFC: Grasso vs. Shevchenko 2",
+  "fighters": [
+   {
+    "name": "Kevin Holland",
+    "result": "L"
+   },
+   {
+    "name": "Jack Della Maddalena",
+    "result": "W"
+   }
+  ],
+  "method": "Decision - Split",
+  "final_round": 3,
+  "final_time": "5:00",
+  "time_format": "3 Rnd (5-5-5)",
+  "sig_by_round": {
+   "Kevin Holland": [
+    "40 of 111",
+    "49 of 127",
+    "38 of 118"
+   ],
+   "Jack Della Maddalena": [
+    "41 of 69",
+    "34 of 61",
+    "30 of 60"
+   ]
+  }
+ }
+}

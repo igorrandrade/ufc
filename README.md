@@ -55,7 +55,8 @@ python -m unittest discover -s tests -v
 | `src/inference.py` | Intervalos e testes estatísticos exploratórios |
 | `src/visuals.py`, `src/dashboard_template.html` | Gráficos e painel interativo |
 | `src/conclusions.py` | Conclusões geradas a partir dos indicadores |
-| `src/source_check.py` | Verificação de acesso à amostra de fichas oficiais |
+| `src/source_check.py` | Tentativa automática de acesso às fichas oficiais (bloqueada pelo site) |
+| `src/source_validation.py` | Conferência campo a campo das 12 fichas oficiais contra a base |
 | `src/run_all.py` | Execução completa e testes |
 | `sql/` | Esquema, restrições, visões e consultas |
 | `data/processed/` | Dados tratados e tabelas de auditoria |
@@ -69,7 +70,7 @@ Fonte primária: [UFCStats](http://ufcstats.com/statistics/events/completed?page
 
 Os hashes esperados estão no pipeline. `outputs/manifest.json` registra URLs, tamanhos e hashes. Os dados de terceiros permanecem sujeitos às condições de suas fontes.
 
-A conferência dos campos de 12 fichas oficiais permanece pendente por indisponibilidade de acesso. A validação interna verifica hashes, chaves, regras de domínio e reconciliação SQL/Python. O resultado da tentativa de acesso fica em `outputs/source_checks.json`.
+**Conferência externa concluída (10/12/2026):** as 12 fichas da amostra (duas por ano e tipo de decisão, seis em cada orientação W/L e L/W) foram abertas no UFCStats e comparadas com a base: 39 campos por ficha, 468 no total, **nenhuma divergência**. O site bloqueia acesso por script, por isso os valores lidos no navegador ficam em `outputs/official_fichas.json`; `python -m src.source_validation` refaz a comparação sem internet e grava `outputs/source_checks.json` (situação por ficha) e `outputs/source_validation_fields.csv` (cada campo). A validação interna complementa essa conferência com hashes, chaves, regras de domínio e reconciliação SQL/Python.
 
 ## Analytics e limites
 
@@ -88,4 +89,4 @@ Os testes estatísticos não ajustam a dependência entre lutas com atletas repe
 
 ### Avaliação pareada e limiares
 
-Execute `python -m src.model_evaluation` para reproduzir o IC pareado, McNemar e precisão/recall por limiar, sem retreinar o modelo. Os resultados ficam em `outputs/model_comparison.json` e `outputs/alert_thresholds.csv`, e na aba Modelo preditivo do painel. O ganho está concentrado nas unânimes; nas divididas não há ganho de acurácia. A conferência externa permanece em 0/12 fichas.
+Execute `python -m src.model_evaluation` para reproduzir o IC pareado, McNemar e precisão/recall por limiar, sem retreinar o modelo. Os resultados ficam em `outputs/model_comparison.json` e `outputs/alert_thresholds.csv`, e na aba Modelo preditivo do painel. O ganho está concentrado nas unânimes; nas divididas não há ganho de acurácia. A conferência externa das 12 fichas oficiais foi concluída sem divergências.

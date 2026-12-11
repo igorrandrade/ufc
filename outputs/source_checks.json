@@ -2,97 +2,145 @@
   {
     "bout_id": "0366e183296fea07",
     "url": "http://ufcstats.com/fight-details/0366e183296fea07",
-    "checked_at": "2026-11-25T19:46:36.551224+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2022,
+    "method": "Dividida",
+    "orientation": "W/L",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "04e2d50c24a88dbd",
     "url": "http://ufcstats.com/fight-details/04e2d50c24a88dbd",
-    "checked_at": "2026-11-25T19:46:36.552426+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2022,
+    "method": "Dividida",
+    "orientation": "W/L",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "029f5c36820fdc09",
     "url": "http://ufcstats.com/fight-details/029f5c36820fdc09",
-    "checked_at": "2026-11-25T19:46:36.552968+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2022,
+    "method": "Unânime",
+    "orientation": "W/L",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "0489b42ac0ab6d4b",
     "url": "http://ufcstats.com/fight-details/0489b42ac0ab6d4b",
-    "checked_at": "2026-11-25T19:46:36.553541+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2022,
+    "method": "Unânime",
+    "orientation": "L/W",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "06d9fb9c995f1e4f",
     "url": "http://ufcstats.com/fight-details/06d9fb9c995f1e4f",
-    "checked_at": "2026-11-25T19:46:43.358866+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2023,
+    "method": "Dividida",
+    "orientation": "W/L",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "0732e6b6eb0a607d",
     "url": "http://ufcstats.com/fight-details/0732e6b6eb0a607d",
-    "checked_at": "2026-11-25T19:46:43.361390+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2023,
+    "method": "Dividida",
+    "orientation": "L/W",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "009feda296ae589c",
     "url": "http://ufcstats.com/fight-details/009feda296ae589c",
-    "checked_at": "2026-11-25T19:46:43.389252+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2023,
+    "method": "Unânime",
+    "orientation": "L/W",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "0197a61472fc351d",
     "url": "http://ufcstats.com/fight-details/0197a61472fc351d",
-    "checked_at": "2026-11-25T19:46:43.666893+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2023,
+    "method": "Unânime",
+    "orientation": "W/L",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "01f7c28804746979",
     "url": "http://ufcstats.com/fight-details/01f7c28804746979",
-    "checked_at": "2026-11-25T19:46:50.399167+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2024,
+    "method": "Dividida",
+    "orientation": "L/W",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "059f5cf0e9e37627",
     "url": "http://ufcstats.com/fight-details/059f5cf0e9e37627",
-    "checked_at": "2026-11-25T19:46:50.409622+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2024,
+    "method": "Dividida",
+    "orientation": "L/W",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "01432891260084a4",
     "url": "http://ufcstats.com/fight-details/01432891260084a4",
-    "checked_at": "2026-11-25T19:46:50.516983+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2024,
+    "method": "Unânime",
+    "orientation": "W/L",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   },
   {
     "bout_id": "02ec66f311dce539",
     "url": "http://ufcstats.com/fight-details/02ec66f311dce539",
-    "checked_at": "2026-11-25T19:46:50.526578+00:00",
-    "field_validation": "pendente",
-    "http_status": 200,
-    "access": "bloqueio de acesso; resposta sem tabela da luta"
+    "year": 2024,
+    "method": "Unânime",
+    "orientation": "L/W",
+    "checked_at": "2026-12-10",
+    "fields_checked": 39,
+    "discrepancies": 0,
+    "field_validation": "validada",
+    "detail": []
   }
 ]

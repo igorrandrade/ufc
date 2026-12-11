@@ -1,6 +1,6 @@
 {
-  "executed_at": "2026-12-10T23:46:37.686924+00:00",
-  "python": "3.12.16",
+  "executed_at": "2026-12-11T00:54:43.536289+00:00",
+  "python": "3.13.18",
   "packages": {
     "numpy": "2.3.5",
     "pandas": "2.2.3",
@@ -9,8 +9,8 @@
     "matplotlib": "3.10.8",
     "ipython": "9.19.1"
   },
-  "tests": 38,
+  "tests": 41,
   "failures": 0,
   "errors": 0,
-  "scope": "Execução local. Não comprova execução no Colab hospedado nem conferência dos campos no UFCStats."
+  "scope": "Execução local. Não comprova execução no Colab hospedado. A conferência das 12 fichas oficiais é refeita a partir de outputs/official_fichas.json."
 }

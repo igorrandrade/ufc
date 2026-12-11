@@ -1,7 +1,9 @@
 {
-  "executed_at": "2026-12-10T23:49:13.629027+00:00",
-  "execution": "local IPython",
-  "code_cells": 10,
+  "executed_code_cells": 11,
   "errors": 0,
-  "scope": "Execução local. Não comprova execução no Colab hospedado nem validação externa."
+  "tests": 41,
+  "executed_at": "2026-12-11T00:55:33.036364+00:00",
+  "python": "3.13.18",
+  "engine": "IPython local",
+  "platform_validation": "Executado localmente; Colab hospedado não conferido"
 }

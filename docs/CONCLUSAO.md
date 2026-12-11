@@ -30,7 +30,7 @@ Usar a contagem como evidência contextual, informando período, tipo de decisã
 
 ## Cobertura e validação dos dados
 
-A base relacional foi integrada; concordâncias, divergências, empates e denominadores foram calculados; as decisões foram comparadas no conjunto e em cada ano; o painel permite consultar luta e rounds. As consultas foram reconciliadas internamente, mas a conferência dos campos das 12 fichas oficiais segue pendente por bloqueio de acesso. Os resultados referem-se ao espelho versionado e devem ser revistos se essa conferência identificar discrepâncias.
+A base relacional foi integrada; concordâncias, divergências, empates e denominadores foram calculados; as decisões foram comparadas no conjunto e em cada ano; o painel permite consultar luta e rounds. As consultas foram reconciliadas internamente, e as 12 fichas oficiais da amostra (duas por ano e tipo de decisão) foram conferidas no UFCStats em 10/12/2026: 468 campos comparados, sem divergências. A conferência é amostral; o restante da base vem do espelho versionado.
 
 ## Papel complementar do Analytics
 
